@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pagebinder",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-07-20",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application" },
+  "vars": {
+    "DEMO_MODE": "true",
+    "APP_URL": "http://localhost:5173",
+    "STRIPE_PRICE_MONTHLY": "",
+    "STRIPE_PRICE_ANNUAL": ""
+  }
+}

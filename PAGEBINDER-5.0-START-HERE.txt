@@ -1,0 +1,41 @@
+PAGEBINDER 5.0 — START HERE
+Generated: July 20, 2026
+
+WHAT THIS REBUILD IS
+PageBinder 5.0 is a complete professional rebuild of the PageBinder umbrella site and workspaces.
+It keeps the Book Formatter free and places Writer, cloud projects, AI Studio, Coloring Book Studio, account billing, and future premium tools inside PageBinder Pro.
+
+PRICING
+- PageBinder Free: $0 — Book Formatter
+- PageBinder Pro Monthly: $8.99 per month
+- PageBinder Pro Annual: $79.99 per year
+
+EASIEST SAFE PREVIEW
+1. Create a NEW temporary Cloudflare Pages project.
+2. Upload PageBinder-v5.0-PROFESSIONAL-PREVIEW.zip.
+3. Open the preview deployment.
+4. Use any email address on the Sign In page to enter professional demo mode.
+5. Visit /admin to preview the owner console.
+
+The preview saves projects locally. It does not process real registrations or payments.
+
+PRODUCTION PACKAGE
+Use PageBinder-v5.0-FULL-SOURCE.zip.
+Read:
+- README.md
+- docs/OWNER_SETUP.md
+- docs/CLOUDFLARE_DEPLOYMENT.md
+- docs/LAUNCH_CHECKLIST.md
+- docs/BUILD_VERIFICATION.md
+
+PRODUCTION SERVICES REQUIRED
+- Cloudflare Worker
+- Supabase project
+- Stripe account
+- final domain
+- production email/SMTP configuration
+
+DO NOT replace the current live site or accept payments until email registration, account isolation, Stripe test Checkout, billing portal, webhook delivery, cancellation, and failed-payment behavior have been tested with your own credentials.
+
+NO SECRETS INCLUDED
+No Supabase service-role key, Stripe secret, webhook secret, AI provider key, or customer data is included.
